@@ -1,0 +1,77 @@
+[
+  {
+    "name": "Free Disk Space",
+    "status": "OK",
+    "detail": "Free space normal: 38.7%"
+  },
+  {
+    "name": "Folder Size",
+    "status": "OK",
+    "detail": "Folder size: 0.0 MB"
+  },
+  {
+    "name": "Large Files",
+    "status": "OK",
+    "detail": "No large files"
+  },
+  {
+    "name": "Free Disk Space",
+    "status": "OK",
+    "detail": "Free space normal: 38.7%"
+  },
+  {
+    "name": "Folder Size",
+    "status": "OK",
+    "detail": "Folder size: 0.0 MB"
+  },
+  {
+    "name": "Large Files",
+    "status": "OK",
+    "detail": "No large files"
+  },
+  {
+    "name": "Free Disk Space",
+    "status": "OK",
+    "detail": "Free space normal: 38.7%"
+  },
+  {
+    "name": "Folder Size",
+    "status": "OK",
+    "detail": "Folder size: 0.0 MB"
+  },
+  {
+    "name": "Large Files",
+    "status": "OK",
+    "detail": "No large files"
+  },
+  {
+    "name": "Free Disk Space",
+    "status": "OK",
+    "detail": "Free space normal: 38.7%"
+  },
+  {
+    "name": "Folder Size",
+    "status": "OK",
+    "detail": "Folder size: 0.0 MB"
+  },
+  {
+    "name": "Large Files",
+    "status": "OK",
+    "detail": "No large files"
+  },
+  {
+    "name": "Free Disk Space",
+    "status": "OK",
+    "detail": "Free space normal: 38.7%"
+  },
+  {
+    "name": "Folder Size",
+    "status": "OK",
+    "detail": "Folder size: 0.0 MB"
+  },
+  {
+    "name": "Large Files",
+    "status": "OK",
+    "detail": "No large files"
+  }
+]

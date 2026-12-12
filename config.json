@@ -1,0 +1,7 @@
+{
+  "min_free_percent": 10,
+  "max_folder_mb": 500,
+  "watch_paths": [
+    "C:/Users/padma/OneDrive/Desktop"
+  ]
+}
